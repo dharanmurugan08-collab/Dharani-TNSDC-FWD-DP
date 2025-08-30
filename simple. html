@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+
+    <!-- Internal CSS -->
+      <style>
+          body { font-family: Arial; background:#f2f2f2; }
+              .form-box {
+                      width: 300px; margin: 50px auto; padding: 20px;
+                            background: white; border-radius: 8px;
+                                  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+              }
+                  label { display:block; margin:10px 0 5px; }
+                      input, select { width:100%; padding:8px; margin-bottom:10px; }
+                          button { background:#4CAF50; color:white; border:none; padding:10px; cursor:pointer; }
+                            </style>
+                            </head>
+                            <body>
+
+                              <div class="form-box">
+                                  <h2>Registration Form</h2>
+                                      
+                                          <!-- Inline CSS example -->
+                                              <label style="color:blue;">Name:</label>
+                                                  <input type="text" placeholder="Enter name">
+                                                      
+                                                          <label>Email:</label>
+                                                              <input type="email" placeholder="Enter emil">
+                                                                  
+                                                                      <label>Password:</label>
+                                                                          <input type="password" placeholder="Enter password">
+                                                                              <label>Course:</label>
+                                                                                  <select>
+                                                                                        <option>BCA</option>
+                                                                                              <option>B.Sc CS</option>
+                                                                                                    <option>BBA</option>
+                                                                                                        </select>
+                                                                                                            
+                                                                                                                <button>Register</button>
+                                                                                                                  </div>
+
+                                                                                                                    <!-- External CSS example -->
+                                                                                                                      <!-- <link rel="stylesheet" href="style.css"> -->
+                                                                                                                      </body>
+                                                                                                                      </html>
+
+
+                                                                                                                          <meta charset="UTF-8">
+                                                                                                                              <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                                                                                                  <title>Student Course Card</title>
+                                                                                                                                      <style>
+                                                                                                                                              body {
+                                                                                                                                                            font-family: Arial, sans-serif;
+                                                                                                                                                                        background-color: #f4f4f9;
+                                                                                                                                                                                    display: flex;
+                                                                                                                                                                                                justify-content: center;
+                                                                                                                                                                                                            align-items: center;
+                                                                                                                                                                                                                        height: 100vh;
+                                                                                                                                                                                                                                    margin: 0;
+                                                                                                                                              }
+
+                                                                                                                                                      .card {
+                                                                                                                                                                    background-color: #fff;
+                                                                                                                                                                                border-radius: 10px;
+                                                                                                                                                                                            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                                                                                                                                                                                                        width: 300px;
+                                                                                                                                                                                                                    overflow: hidden;
+                                                                                                                                                                                                                                text-align: center;
+                                                                                                                                                                                                                                            padding: 20px;
+                                                                                                                                                      }
+
+                                                                                                                                                              .card img {
+                                                                                                                                                                            width: 90px;
+                                                                                                                                                                                        height: 157px;
+                                                                                                                                                                                                    border-radius: 50%;
+                                                                                                                                                                                                                margin-bottom: 10px;
+                                                                                                                                                              }
+
+                                                                                                                                                                      .card h2 {
+                                                                                                                                                                                    font-size: 24px;
+                                                                                                                                                                                                color: #333;
+                                                                                                                                                                      }
+
+                                                                                                                                                                              .card p {
+                                                                                                                                                                                            font-size: 18px;
+                                                                                                                                                                                                        color: #555;
+                                                                                                                                                                              }
+
+                                                                                                                                                                                      .card .course-details {
+                                                                                                                                                                                                    background-color: #f1f1f1;
+                                                                                                                                                                                                                margin-top: 10px;
+                                                                                                                                                                                                                            padding: 10px;
+                                                                                                                                                                                                                                        border-radius: 8px;
+                                                                                                                                                                                      }
+
+                                                                                                                                                                                              .card .course-details span {
+                                                                                                                                                                                                            font-weight: bold;
+                                                                                                                                                                                                                        color: #333;
+                                                                                                                                                                                              }
+
+                                                                                                                                                                                                      .card .btn {
+                                                                                                                                                                                                                    background-color: #4CAF50;
+                                                                                                                                                                                                                                color: block;
+                                                                                                                                                                                                                                            border: none;
+                                                                                                                                                                                                                                                        padding: 10px 20px;
+                                                                                                                                                                                                                                                                    margin-top: 20px;
+                                                                                                                                                                                                                                                                                border-radius: 5px;
+                                                                                                                                                                                                                                                                                            cursor: pointer;
+                                                                                                                                                                                                                                                                                                        transition: background-color 0.3s;
+                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                              .card .btn:hover {
+                                                                                                                                                                                                                            background-color: #45a049;
+                                                                                                                                                                                                              }
+                                                                                                                                                                                                                  </style>
+                                                                                                                                                                                                                  </head>
+                                                                                                                                                                                                                  <body>
+
+                                                                                                                                                                                                                      <div class="card">
+                                                                                                                                                                                                                              <img src="https://via.placeholder.com/100" alt="Student Profile Picture">
+                                                                                                                                                                                                                                      <h2>M.dharani</h2>
+                                                                                                                                                                                                                                              <p>Student ID: 12345</p>
+                                                                                                                                                                                                                                                      <p>Email:dharan.murugan08@gmail.com
+                                                                                                                                                                                                                                                                  .com</p>
+
+                                                                                                                                                                                                                                                                          <div class="course-details">
+                                                                                                                                                                                                                                                                                      <h3>Course Details:</h3>
+                                                                                                                                                                                                                                                                                                  <p><span>Course Name:</span> Web Development</p>
+                                                                                                                                                                                                                                                                                                              <p><span>Instructor:</span> Jane Smith</p>
+                                                                                                                                                                                                                                                                                                                          <p><span>Duration:</span> 6 months</p>
+                                                                                                                                                                                                                                                                                                                                      <p><span>Status:</span> Active</p>
+                                                                                                                                                                                                                                                                                                                                              </div>
+
+                                                                                                                                                                                                                                                                                                                                                      <button class="btn">View More Details</button>
+                                                                                                                                                                                                                                                                                                                                                          </div>
+
+                                                                                                                                                                                                                                                                                                                                                          </body>
+                                                                                                                                                                                                                                                                                                                                                          </html>
+
+                                                                                                                                                                                                                                                                                                                                                          p
+                                                                                                                                                                                                              }
+                                                                                                                                                                                                      }
+                                                                                                                                                                                              }
+                                                                                                                                                                                      }
+                                                                                                                                                                              }
+                                                                                                                                                                      }
+                                                                                                                                                              }
+                                                                                                                                                      }
+                                                                                                                                              }
+              }
